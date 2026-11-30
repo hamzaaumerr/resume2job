@@ -19,7 +19,7 @@ No setup needed. Enter your own Groq API key in the sidebar and run it in the br
 - Multiple profiles, and a live list of the Groq models available to your key
 
 ## Setup
-Requires Python 3.9+ and a [Groq API key](https://console.groq.com/keys).
+Requires Python 3.1+ and a [Groq API key](https://console.groq.com/keys).
  
 ```bash
 git clone https://github.com/hamzaaumerr/resume2job.git
